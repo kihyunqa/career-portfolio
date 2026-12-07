@@ -5,7 +5,7 @@
 
 **GitHub**: https://github.com/kihyunqa/career-portfolio
 
-**Claude MCP 자동화** — Claude Desktop + MCP 서버 5개로 TC 생성 → E2E 테스트 → GitHub 커밋 → Notion 문서화 → Slack 알림을 한 흐름으로 연결했습니다. → [자세히 보기](mcp-automation/README.md)
+**Claude MCP 자동화** — Claude Desktop + MCP 서버 5개로 TC 생성 → E2E 테스트 → GitHub 커밋 → Notion 문서화 → Slack 알림을 한 흐름으로 연결했습니다. 실제 동작 화면, Playwright spec 12개, 막혔던 지점까지 [mcp-automation](mcp-automation/README.md)에 있습니다.
 
 | 사용자 흐름 | 화면 뒤까지 | 자동화 판단 | 끝까지 추적 |
 |---|---|---|---|
@@ -17,15 +17,13 @@
 |---|---|
 | 30초 | [이력서](이력서.md) — 경력 6년 9개월 한 장 요약 |
 | 3분 | [경력기술서](경력기술서.md) — 회사별 담당 업무와 주요 프로젝트 |
-| 5분 | [Claude MCP 자동화](mcp-automation/README.md) — TC 생성부터 Slack 알림까지 한 흐름으로 연결 |
+| 5분 | [Claude MCP 자동화](mcp-automation/README.md) — 실제 동작 화면, 코드, 첫 실행 리포트 |
 | 5분 | [사례 3건](cases/README.md) — 문제 → 진단 → 조치 → 결과 → 원칙 |
 | 더 보기 | [테스트케이스 샘플](tc-samples/README.md) — 해피패스·네거티브·엣지케이스 6건 |
 
 ## 그 밖의 자료
 
-MCP 자동화의 실제 구현과 데모는 기존 레포에 있습니다: [github.com/kihyunqa/qa-portfolio](https://github.com/kihyunqa/qa-portfolio)
-
-- [TC 관리 툴 데모](https://kihyunqa.github.io/qa-portfolio/tc-manager/) · [Playwright spec](https://github.com/kihyunqa/qa-portfolio/tree/main/playwright-tests) · [알림 워크플로](https://github.com/kihyunqa/qa-portfolio/blob/main/.github/workflows/qa-notify.yml)
+- [TC 관리 툴 데모](https://kihyunqa.github.io/qa-portfolio/tc-manager/) · [Playwright spec](mcp-automation/playwright-tests) · [QA 자동화 리포트](mcp-automation/qa-automation-report.md)
 
 ## 연락
 

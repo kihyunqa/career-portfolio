@@ -43,4 +43,4 @@ MCP 자동화로 생성한 TC 중 6건입니다. 가상의 로그인·결제 서
 - 스텝: 장바구니 담기 → 쿠폰 적용 → 결제
 - 기대 결과: 할인은 최종 합산 후 1회만 적용, 소수점 반올림 오차 0원
 
-전체 TC 파일은 [기존 레포](https://github.com/kihyunqa/qa-portfolio)에서 볼 수 있습니다.
+MCP 통합 TC 30건은 [testcase_mcp-integration.md](../mcp-automation/testcase_mcp-integration.md)에서 볼 수 있습니다.
